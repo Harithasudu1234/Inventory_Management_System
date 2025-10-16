@@ -1,0 +1,16 @@
+Product_ID,Product_Name,Current_Stock,Avg_Daily_Demand,Lead_Time_Days,Safety_Stock
+P001,Cola 330ml,250,40,5,100
+P002,Diet Cola 500ml,120,30,6,80
+P003,Sprite 330ml,400,50,4,90
+P004,Fanta 500ml,150,35,5,70
+P005,Powerade 1L,60,20,7,50
+P006,Coke Zero 330ml,300,45,5,110
+P007,Dr Pepper 500ml,180,25,6,60
+P008,Oasis Apple Blackcurrant 1L,90,15,7,40
+P009,Sprite Zero 500ml,220,30,5,80
+P010,Fanta Lemon 330ml,140,20,4,50
+P011,Monster Energy Green 500ml,110,40,8,100
+P012,Appletiser 275ml,350,10,4,30
+P013,Honest Lemon Iced Tea 500ml,75,12,6,35
+P014,Schweppes Tonic Water 1L,280,18,5,55
+P015,Costa Coffee RTD Espresso,130,22,7,70

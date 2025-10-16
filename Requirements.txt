@@ -1,0 +1,36 @@
+pandas
+matplotlib
+
+Inventory Management System (Python Project)
+
+Overview
+
+This project demonstrates a basic Inventory Management System using Python and Jupyter Notebook.  
+It calculates reorder points (ROP) based on demand, lead time, and safety stock, and identifies which products need restocking.
+
+Formula
+Reorder Point (ROP) = (Average Daily Demand × Lead Time in Days) + Safety Stock
+
+Features
+- Calculates reorder points for multiple SKUs  
+- Identifies items below reorder point  
+- Visualizes stock vs reorder levels using bar charts  
+- Outputs updated inventory CSV
+
+Tools & Libraries
+- Python 3.13
+- pandas
+- matplotlib
+- Jupyter Notebook
+
+How to Run
+1. Open Jupyter Notebook
+2. Run all cells in `ims_analysis.ipynb`
+
+Folder Structure
+
+
+
+Example Output
+Bar chart comparing current stock vs reorder point for each SKU.
+
